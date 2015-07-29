@@ -18,4 +18,4 @@ It should be formatted kind of like `00:55:17.938-00:57:30.933`
 
 Put the output somewhere where you'll easily be able to find it, then press Start muxing. It shouldn't take very long (less than a minute).
 
-Next, use this split part as your input file in WebM for Retards.
+Next, use this split part as your input file in WebM for Gits.
